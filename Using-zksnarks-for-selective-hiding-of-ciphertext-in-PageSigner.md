@@ -1,3 +1,5 @@
+UPDATE: There is a better technique for achieving the same thing as desribed below. It doesn't involve zk proofs . I'm gonna leave this write-up here for future references.
+
 ### ---What we are trying to achieve:
 
 
